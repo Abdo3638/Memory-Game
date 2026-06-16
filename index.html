@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Memory Game</title>
+  </head>
+  <body>
+    <h1 class="title">Memory Game</h1>
+    <div class="time">
+      You Have <span>30</span> Seconds Left
+    </div>
+    <div class="start-button">
+      <button>Start Game</button>
+    </div>
+    <div class="cards-container">
+      <div class="card">
+        <img class="banana" src="imgs/banana.jpg" alt="" />
+        <div class="remember"></div>
+      </div>
+      <div class="card">
+        <img class="banana" src="imgs/banana-clone.jpg" alt="" />
+        <div class="remember"></div>
+      </div>
+      <div class="card">
+        <img class="books" src="imgs/books.jpg" alt="" />
+        <div class="remember"></div>
+      </div>
+      <div class="card">
+        <img class="books" src="imgs/books-clone.jpg" alt="" />
+        <div class="remember"></div>
+      </div>
+      <div class="card">
+        <img class="football" src="imgs/football.jpg" alt="" />
+        <div class="remember"></div>
+      </div>
+      <div class="card">
+        <img class="football" src="imgs/football-clone.jpg" alt="" />
+        <div class="remember"></div>
+      </div>
+      <div class="card">
+        <img class="keys" src="imgs/keys.jpg" alt="" />
+        <div class="remember"></div>
+      </div>
+      <div class="card">
+        <img class="keys" src="imgs/keys-clone.jpg" alt="" />
+        <div class="remember"></div>
+      </div>
+      <div class="card">
+        <img class="mobile" src="imgs/mobile.png" alt="" />
+        <div class="remember"></div>
+      </div>
+      <div class="card">
+        <img class="mobile" src="imgs/mobile-clone.png" alt="" />
+        <div class="remember"></div>
+      </div>
+      <div class="card">
+        <img class="rocket" src="imgs/rocket.jpg" alt="" />
+        <div class="remember"></div>
+      </div>
+      <div class="card">
+        <img class="rocket" src="imgs/rocket-clone.jpg" alt="" />
+        <div class="remember"></div>
+      </div>
+    </div>
+    <audio class="right-picture-sound" preload="auto" src="sounds/49447089-game-start-317318.mp3"></audio>
+    <audio class="game-won-sound" preload="auto" src="sounds/storegraphic-crowd-cheers-314921.mp3"></audio>
+    <audio class="game-start-sound" preload="auto" src="sounds/freesound_community-game-start-6104.mp3"></audio>
+    <audio class="game-over-sound" preload="auto" src="sounds/alphix-game-over-417465.mp3"></audio>
+    <audio class="wrong-picture-sound" preload="auto" src="sounds/freesound_community-game-over-arcade-6435.mp3"></audio>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
