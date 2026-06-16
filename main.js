@@ -99,7 +99,7 @@ function checker() {
       secondCard = null;
       isChecking = false;
       playSound(wrongPictureSound);
-    }, 2000);
+    }, 1000);
   }
 }
 
